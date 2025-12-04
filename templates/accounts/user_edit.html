@@ -1,0 +1,47 @@
+{% extends 'accounts/base.html' %}
+{% block title %}Edit User{% endblock %}
+
+{% block content %}
+<h2 class="mb-3">Edit User: {{ user_obj.username }}</h2>
+
+<div class="row">
+    <div class="col-md-5">
+        <div class="card shadow-sm mb-3">
+            <div class="card-body">
+                <form method="post">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label class="form-label">Role</label>
+                        <select name="role" class="form-select">
+                            <option value="admin" {% if user_obj.role == 'admin' %}selected{% endif %}>Admin</option>
+                            <option value="manager" {% if user_obj.role == 'manager' %}selected{% endif %}>Manager</option>
+                            <option value="user" {% if user_obj.role == 'user' %}selected{% endif %}>Normal User</option>
+                        </select>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input type="checkbox" class="form-check-input" id="is_active"
+                               name="is_active" {% if user_obj.is_active %}checked{% endif %}>
+                        <label class="form-check-label" for="is_active">Active</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-save me-1"></i> Update
+                    </button>
+                    <a href="{% url 'user_list' %}" class="btn btn-outline-secondary ms-2">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <div class="card-body small text-muted">
+                <p class="mb-1"><strong>Email:</strong> {{ user_obj.email }}</p>
+                <p class="mb-1"><strong>Joined:</strong> {{ user_obj.date_joined|date:"Y-m-d H:i" }}</p>
+                <p class="mb-0"><strong>Current Role:</strong> {{ user_obj.get_role_display }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

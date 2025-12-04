@@ -1,0 +1,48 @@
+/* Feature cards on About page */
+.feature-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 14px 16px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 10px rgba(148, 163, 184, 0.15);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(148, 163, 184, 0.25);
+}
+
+/* Dashboard stats cards */
+.stats-card {
+    border-radius: 16px;
+    padding: 14px 16px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.stats-card-blue {
+    border-left: 4px solid #0d6efd;
+}
+
+.stats-card-green {
+    border-left: 4px solid #198754;
+}
+
+.stats-card-yellow {
+    border-left: 4px solid #ffc107;
+}
+
+.stats-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.stats-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+}

@@ -1,0 +1,28 @@
+{% extends 'accounts/base.html' %}
+{% block title %}Help{% endblock %}
+
+{% block content %}
+<h2 class="mb-3">Help &amp; Roles</h2>
+<p class="text-muted">
+    Quick explanation of how access works in this system:
+</p>
+
+<ul class="list-group mb-3">
+    <li class="list-group-item">
+        <strong>Admin</strong> – Full control: can create, edit, deactivate, and delete users;
+        can view dashboard stats and manage all data.
+    </li>
+    <li class="list-group-item">
+        <strong>Manager</strong> – Can view dashboard stats and recent users, but cannot
+        perform destructive actions like delete.
+    </li>
+    <li class="list-group-item">
+        <strong>Normal User</strong> – Can only see their own profile and update basic details.
+    </li>
+</ul>
+
+<p class="small text-muted">
+    This page exists mainly to make the project feel complete and explain the functionality
+    during an interview demo.
+</p>
+{% endblock %}

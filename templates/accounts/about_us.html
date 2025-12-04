@@ -1,0 +1,109 @@
+{% extends 'accounts/base.html' %}
+{% block title %}About Project - RBMS{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+
+        <div class="mb-4">
+            <span class="badge bg-dark-subtle text-dark small text-uppercase mb-2">
+                Portfolio Highlight
+            </span>
+            <h2 class="fw-bold mb-2">
+                🔥 Full-Stack Project for Fresher – Role-Based User Management System
+            </h2>
+            <p class="text-muted">
+                This application is designed as a complete full-stack project that a fresher can
+                confidently present in interviews. It demonstrates not just UI, but proper backend
+                logic, authentication, authorization, and database integration.
+            </p>
+        </div>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="feature-card h-100">
+                    <h6 class="text-uppercase text-muted small mb-1">Authentication</h6>
+                    <h5 class="mb-2"><i class="bi bi-shield-lock-fill me-1"></i> Auth System</h5>
+                    <p class="mb-0 small">
+                        Login, Logout, and Register using Django’s authentication system with a
+                        custom user model.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card h-100">
+                    <h6 class="text-uppercase text-muted small mb-1">CRUD</h6>
+                    <h5 class="mb-2"><i class="bi bi-pencil-square me-1"></i> User Management</h5>
+                    <p class="mb-0 small">
+                        Admin can create, read, update, and delete users directly from a custom
+                        interface and the Django admin panel.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card h-100">
+                    <h6 class="text-uppercase text-muted small mb-1">Dashboard</h6>
+                    <h5 class="mb-2"><i class="bi bi-speedometer2 me-1"></i> Admin Dashboard</h5>
+                    <p class="mb-0 small">
+                        Role-based dashboard showing total users, role distribution, and recent users.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="feature-card h-100">
+                    <h6 class="text-uppercase text-muted small mb-1">Roles</h6>
+                    <h5 class="mb-2"><i class="bi bi-diagram-3-fill me-1"></i> Role-Based Access</h5>
+                    <p class="mb-0 small">
+                        Three roles: <strong>Admin</strong>, <strong>Manager</strong>, and
+                        <strong>Normal User</strong> – each with different permissions and views.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card h-100">
+                    <h6 class="text-uppercase text-muted small mb-1">Backend Logic</h6>
+                    <h5 class="mb-2"><i class="bi bi-cpu-fill me-1"></i> Proper Backend</h5>
+                    <p class="mb-0 small">
+                        Custom decorators for role checks, centralized logic in views, and clean URL
+                        structures, following Django best practices.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card h-100">
+                    <h6 class="text-uppercase text-muted small mb-1">Database & UI</h6>
+                    <h5 class="mb-2"><i class="bi bi-database-fill-gear me-1"></i> DB + Clean UI</h5>
+                    <p class="mb-0 small">
+                        SQLite database for persistence, Bootstrap-based responsive UI, and custom
+                        styling for a modern portfolio look.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="mb-2">How to explain this project in an interview</h5>
+                <p class="small text-muted">
+                    “I built a Role-Based User Management System using Django and SQLite. The application
+                    has three roles – Admin, Manager, and Normal User. I extended Django’s default user
+                    model into a <code>CustomUser</code> with a <code>role</code> field, so all authorization
+                    logic is centralized. Features include registration, login, logout, a dashboard with
+                    overall user statistics, and role-specific views. Admins can do full CRUD on users,
+                    managers have limited access, and normal users can only view and update their profile.
+                    The frontend uses Bootstrap 5 with a custom, responsive UI.”
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
+
